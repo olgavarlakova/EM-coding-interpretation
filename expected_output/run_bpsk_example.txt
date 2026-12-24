@@ -1,0 +1,68 @@
+
+=== SNR 6 dB (true h=1.0, s2=0.2512) ===
+estimate h=0.9985, s2=0.2515
+iterations to |h_t - h_hat| < 1e-6: 15
+bits given back per sample H(s|y) = 0.0891
+rate: Jacobian 0.1978, observed error ratio 0.1978
+fraction of missing information, largest eigenvalue of (Io+Im)^-1 Im: 0.1978
+check -Hess Q = Io + Im (identity (11)), max |(-Hess Q) - (Io + Im)| / max|Io + Im|: 8.35080578059515e-08
+per-sample Io/n:
+ [[3.88736166 0.3496632 ]
+ [0.3496632  6.51414992]] 
+per-sample Im/n:
+ [[ 0.08808914 -0.34966318]
+ [-0.34966318  1.38796149]]
+hard-decision bit error rate: 0.02323
+check monotone l: True
+check direct ML, max |diff|: 8.500941839351128e-09
+check bound, l - (Q + H_t) at theta_t: -2.9103830456733704e-11
+check bound, min gap over 500 random theta: 0.7659460182767361
+check fixed point residual: 4.596323321948148e-14
+h=0: EM moves it by 0.0 | l(0) - l(hat) = -16964.38074662516
+     nearby: along the ridge s2=m2-h^2: 11.50282670656452 | h only: -14.481446545687504
+
+=== SNR 0 dB (true h=1.0, s2=1.0000) ===
+estimate h=0.9965, s2=1.0026
+iterations to |h_t - h_hat| < 1e-6: 65
+bits given back per sample H(s|y) = 0.5171
+rate: Jacobian 0.8022, observed error ratio 0.8022
+fraction of missing information, largest eigenvalue of (Io+Im)^-1 Im: 0.8022
+check -Hess Q = Io + Im (identity (11)), max |(-Hess Q) - (Io + Im)| / max|Io + Im|: 1.8330957004181914e-08
+per-sample Io/n:
+ [[0.72897086 0.26680366]
+ [0.26680366 0.23224742]] 
+per-sample Im/n:
+ [[ 0.26844528 -0.26680366]
+ [-0.26680366  0.26517208]]
+hard-decision bit error rate: 0.15958
+check monotone l: True
+check direct ML, max |diff|: 8.19204712954047e-08
+check bound, l - (Q + H_t) at theta_t: -2.9103830456733704e-11
+check bound, min gap over 500 random theta: 0.24133858439745381
+check fixed point residual: 6.45039577307216e-13
+h=0: EM moves it by 0.0 | l(0) - l(hat) = -942.7268263591977
+     nearby: along the ridge s2=m2-h^2: 1.6715506670298055 | h only: -8.241029212862486
+
+=== SNR -3 dB (true h=1.0, s2=1.9953) ===
+estimate h=0.9883, s2=2.0133
+iterations to |h_t - h_hat| < 1e-6: 151
+bits given back per sample H(s|y) = 0.7165
+rate: Jacobian 0.9415, observed error ratio 0.9415
+fraction of missing information, largest eigenvalue of (Io+Im)^-1 Im: 0.9415
+check -Hess Q = Io + Im (identity (11)), max |(-Hess Q) - (Io + Im)| / max|Io + Im|: 5.7845057812963027e-08
+per-sample Io/n:
+ [[0.25934396 0.11650981]
+ [0.11650981 0.06616447]] 
+per-sample Im/n:
+ [[ 0.23735553 -0.11650981]
+ [-0.11650981  0.05719073]]
+hard-decision bit error rate: 0.23932
+check monotone l: True
+check direct ML, max |diff|: 7.490522246911269e-08
+check bound, l - (Q + H_t) at theta_t: 0.0
+check bound, min gap over 500 random theta: 0.6095225702738389
+check fixed point residual: 8.961720254774264e-13
+h=0: EM moves it by 0.0 | l(0) - l(hat) = -124.89982250583125
+     nearby: along the ridge s2=m2-h^2: 0.31382689785095863 | h only: -4.098818746220786
+
+wrote fig_bpsk_convergence.tex
