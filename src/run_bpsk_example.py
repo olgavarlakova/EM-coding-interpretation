@@ -40,7 +40,8 @@ for snr, style in zip(SNRS_DB, STYLES):
     observed = np.exp(np.mean(np.diff(np.log(err[k])))) if len(k) > 1 else np.nan
 
     print(f"\n=== SNR {snr} dB (true h={H_TRUE}, s2={s2_true:.4f}) ===")
-    print(f"estimate h={hat[0]:.4f}, s2={hat[1]:.4f}")
+    print(f"estimate h={hat[0]:.8f}, s2={hat[1]:.8f}")
+    print(f"as reported in the paper: ({hat[0]:.3f}, {hat[1]:.3f})")
     print("iterations to |h_t - h_hat| < 1e-6:", int(np.argmax(err < 1e-6)))
     print(f"bits given back per sample H(s|y) = {Hz:.4f}")
     print(f"rate: Jacobian {rate(y, hat):.4f}, observed error ratio {observed:.4f}")
