@@ -1,6 +1,7 @@
 
 === SNR 6 dB (true h=1.0, s2=0.2512) ===
-estimate h=0.9985, s2=0.2515
+estimate h=0.99848404, s2=0.25154380
+as reported in the paper: (0.998, 0.252)
 iterations to |h_t - h_hat| < 1e-6: 15
 bits given back per sample H(s|y) = 0.0891
 rate: Jacobian 0.1978, observed error ratio 0.1978
@@ -22,7 +23,8 @@ h=0: EM moves it by 0.0 | l(0) - l(hat) = -16964.38074662516
      nearby: along the ridge s2=m2-h^2: 11.50282670656452 | h only: -14.481446545687504
 
 === SNR 0 dB (true h=1.0, s2=1.0000) ===
-estimate h=0.9965, s2=1.0026
+estimate h=0.99645943, s2=1.00259055
+as reported in the paper: (0.996, 1.003)
 iterations to |h_t - h_hat| < 1e-6: 65
 bits given back per sample H(s|y) = 0.5171
 rate: Jacobian 0.8022, observed error ratio 0.8022
@@ -44,7 +46,8 @@ h=0: EM moves it by 0.0 | l(0) - l(hat) = -942.7268263591977
      nearby: along the ridge s2=m2-h^2: 1.6715506670298055 | h only: -8.241029212862486
 
 === SNR -3 dB (true h=1.0, s2=1.9953) ===
-estimate h=0.9883, s2=2.0133
+estimate h=0.98825591, s2=2.01328974
+as reported in the paper: (0.988, 2.013)
 iterations to |h_t - h_hat| < 1e-6: 151
 bits given back per sample H(s|y) = 0.7165
 rate: Jacobian 0.9415, observed error ratio 0.9415
